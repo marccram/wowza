@@ -2,7 +2,8 @@
 ## Title: WoWZA
 ## Notes: World of Warcraft Zone Advisor. Ask an AI about your zone, quests, class, spec and leveling. Needs the companion app.
 ## Author: marccram
-## Version: 0.2.0
+## Version: 0.2.2
+## X-Github: https://github.com/marccram/wowza
 ## IconTexture: Interface\AddOns\WoWZA\icon
 ## AddonCompartmentFunc: WoWZA_OnAddonCompartmentClick
 ## SavedVariables: WoWZADB
